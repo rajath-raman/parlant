@@ -51,12 +51,12 @@ class LocalTracer(Tracer):
         self._instance_id = generate_id()
 
         self._scopes = contextvars.ContextVar[str](
-            f"correlator_{self._instance_id}_scopes",
+            f"tracer_{self._instance_id}_scopes",
             default="",
         )
 
         self._properties = contextvars.ContextVar[Mapping[str, Any]](
-            f"correlator_{self._instance_id}_properties",
+            f"tracer_{self._instance_id}_properties",
             default={},
         )
 
