@@ -346,7 +346,7 @@ class NLPServices:
         if error := QwenService.verify_environment():
             raise SDKError(error)
 
-        return QwenService(container[Logger])
+        return QwenService(container[Logger], container[Meter])
 
     @staticmethod
     def snowflake(container: Container) -> NLPService:
