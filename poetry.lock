@@ -4015,8 +4015,8 @@ pydantic = "^2.9.2"
 [package.source]
 type = "git"
 url = "https://github.com/emcie-co/parlant-client-python.git"
-reference = "develop.1755186453"
-resolved_reference = "5dd8e037f16756e44f383d079fda38257b7d7edb"
+reference = "develop.1758804527"
+resolved_reference = "d25345bfeeee10987c87b58ed2c77352a8d438d6"
 
 [[package]]
 name = "parse"
@@ -7246,4 +7246,4 @@ vertex = ["anthropic", "google-api-core", "google-auth", "google-genai", "torch"
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.10"
-content-hash = "827048ac9ad97094fa801a444498be5688d44a6e6fa9ab54cbbd4edfcdf1efd5"
+content-hash = "e7e4091ba5611312958563edcd654bd521d8177420b5be214eefd76d7f5fb609"
